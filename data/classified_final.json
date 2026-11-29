@@ -26696,5 +26696,18 @@
     "updatedAt": "2025-12-09T13:18:42Z",
     "category": "Knowledge & Inspiration",
     "subcategory": "Design & Fun"
+  },
+  {
+    "id": 1298525415,
+    "name": "tinyjsapp",
+    "owner": "tarwin",
+    "url": "https://github.com/tarwin/tinyjsapp",
+    "description": "Build native apps in JS. Backend, frontend. ~5Mb.",
+    "language": "C",
+    "stars": 1465,
+    "topics": [],
+    "updatedAt": "2026-11-28T08:09:30Z",
+    "category": "Languages & Engineering",
+    "subcategory": "Compilers & Tooling"
   }
 ]
