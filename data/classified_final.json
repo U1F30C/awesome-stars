@@ -26709,5 +26709,39 @@
     "updatedAt": "2026-11-28T08:09:30Z",
     "category": "Languages & Engineering",
     "subcategory": "Compilers & Tooling"
+  },
+  {
+    "id": 1453132706,
+    "name": "yogurt",
+    "owner": "FrigadeHQ",
+    "url": "https://github.com/FrigadeHQ/yogurt",
+    "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+    "language": "TypeScript",
+    "stars": 4232,
+    "topics": [
+      "ai-meeting-assistant",
+      "ai-notetaker",
+      "electron",
+      "granola-alternative",
+      "linux",
+      "llama-cpp",
+      "local-ai",
+      "local-first",
+      "macos",
+      "mcp",
+      "meeting-minutes",
+      "meeting-notes",
+      "offline-first",
+      "open-source",
+      "privacy",
+      "speech-to-text",
+      "transcription",
+      "whisper",
+      "whisper-cpp",
+      "windows"
+    ],
+    "updatedAt": "2026-12-05T18:21:11Z",
+    "category": "Standalone Tools & Apps",
+    "subcategory": "Writing & Notes"
   }
 ]
