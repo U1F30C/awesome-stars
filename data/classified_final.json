@@ -22504,6 +22504,28 @@
     "subcategory": "Agents"
   },
   {
+    "id": 1159323006,
+    "name": "crit",
+    "owner": "tomasz-tomczyk",
+    "url": "https://github.com/tomasz-tomczyk/crit",
+    "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.",
+    "language": "Go",
+    "stars": 1419,
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "ai-tools",
+      "cli",
+      "code-review",
+      "developer-tools",
+      "llm",
+      "markdown"
+    ],
+    "updatedAt": "2026-12-16T17:44:42Z",
+    "category": "AI, LLMs & Data",
+    "subcategory": "Agents"
+  },
+  {
     "id": 1160497244,
     "name": "floci",
     "owner": "floci-io",
@@ -26743,5 +26765,87 @@
     "updatedAt": "2026-12-05T18:21:11Z",
     "category": "Standalone Tools & Apps",
     "subcategory": "Writing & Notes"
+  },
+  {
+    "id": 1461163610,
+    "name": "FreeHand",
+    "owner": "microsoft",
+    "url": "https://github.com/microsoft/FreeHand",
+    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "language": "Python",
+    "stars": 12688,
+    "topics": [
+      "agent-harness",
+      "agentopt",
+      "ai-agents",
+      "cli",
+      "coding-agent",
+      "llm-agents",
+      "terminal-agent"
+    ],
+    "updatedAt": "2026-12-17T02:05:02Z",
+    "category": "AI, LLMs & Data",
+    "subcategory": "Agents"
+  },
+  {
+    "id": 523861541,
+    "name": "fluent-emoji",
+    "owner": "xsalazar",
+    "url": "https://github.com/xsalazar/fluent-emoji",
+    "description": "🚀 This repository contains the website source code for https://fluentemoji.com. This website allows for browsing Microsoft's \"familiar, friendly, and modern emoji\". Including additional features such as: browsing supported skintones, swapping illustration styles, and quickly downloading the source images",
+    "language": "TypeScript",
+    "stars": 108,
+    "topics": [
+      "emoji",
+      "fluent",
+      "fluent-emoji",
+      "fluentui",
+      "fluentui-emoji",
+      "github-pages",
+      "microsoft",
+      "react",
+      "typescript"
+    ],
+    "updatedAt": "2026-12-16T14:42:16Z",
+    "category": "Knowledge & Inspiration",
+    "subcategory": "Design & Fun"
+  },
+  {
+    "id": 926087200,
+    "name": "xiaozhi-esp32-server",
+    "owner": "xinnan-tech",
+    "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+    "description": "本项目为xiaozhi-esp32提供后端服务，帮助您快速搭建ESP32设备控制服务器。Backend service for xiaozhi-esp32, helps you quickly build an ESP32 device control server.",
+    "language": "JavaScript",
+    "stars": 11629,
+    "topics": [
+      "dify",
+      "esp32",
+      "mcp-server",
+      "xiaozhi",
+      "xiaozhi-ai",
+      "xiaozhi-esp32",
+      "xiaozhi-server"
+    ],
+    "updatedAt": "2026-12-17T07:29:06Z",
+    "category": "Languages & Engineering",
+    "subcategory": "Electronics & IoT"
+  },
+  {
+    "id": 850267588,
+    "name": "xiaozhi-esp32",
+    "owner": "78",
+    "url": "https://github.com/78/xiaozhi-esp32",
+    "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
+    "language": "C++",
+    "stars": 34738,
+    "topics": [
+      "chatbot",
+      "esp32",
+      "mcp"
+    ],
+    "updatedAt": "2026-12-15T16:08:14Z",
+    "category": "Languages & Engineering",
+    "subcategory": "Electronics & IoT"
   }
 ]
